@@ -1,0 +1,13 @@
+{
+  "name": "sr-life",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SR Life personal dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
